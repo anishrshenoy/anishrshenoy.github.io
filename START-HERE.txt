@@ -1,0 +1,14 @@
+ANISH SHENOY — READY-TO-USE ENGINEERING PORTFOLIO
+
+1. Extract the ZIP file to a folder.
+2. Open index.html in Chrome/Edge/Safari to preview the homepage.
+3. Open the extracted folder in Visual Studio Code to edit.
+4. Open README.md for the full page list, customization, public-disclosure checklist, and free GitHub Pages publishing steps.
+5. To update your resume, replace assets/resume/Anish_Shenoy_Resume.pdf with your newer PDF using the same name.
+6. To publish, upload all extracted site files (not the ZIP) to the ROOT of a GitHub repository and enable GitHub Pages for main / (root).
+
+BEFORE PUBLICATION: Check approval to publicly share TMHNA/Raymond project metrics, technical details, and your phone number. Remove anything not cleared for public release.
+
+This site includes 7 detailed case studies (6 industry + Eco Tech Rover), publications, education, certifications, work experience, contact, and your supplied resume.
+
+NEW: The Projects page has separate TMHNA Projects and Bachelor's Final-Year Project sections. The full IEOM paper PDF is linked from Publications.
